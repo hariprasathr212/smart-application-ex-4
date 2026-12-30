@@ -1,5 +1,5 @@
 # smart-application-ex-4
-# EXPERIMENT 10 - Real time monitoring alarms and notifications
+# - Real time monitoring alarms and notifications
 
 ## Aim 
 
